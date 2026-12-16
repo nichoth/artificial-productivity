@@ -11,7 +11,7 @@ fully auto Ralph loop.
 
 <!-- toc -->
 
-- [1. The Plan](#1-the-plan)
+- [The Plan](#the-plan)
   * [obra/superpowers](#obrasuperpowers)
   * [`speckit`](#speckit)
   * [ed3dai/ed3d-plugins](#ed3daied3d-plugins)
@@ -19,6 +19,7 @@ fully auto Ralph loop.
 - [The Ralph Loop](#the-ralph-loop)
   * [The Details](#the-details)
 - [See Also](#see-also)
+  * [Pages](#pages)
   * [Writing](#writing)
   * [Video](#video)
 
@@ -26,7 +27,7 @@ fully auto Ralph loop.
 
 </details>
 
-## 1. The Plan
+## The Plan
 
 Models have a limited context window. You want to use the plan phase to
 create a written document that another instance can easily follow. You
@@ -151,6 +152,12 @@ See [skills/prd][prd-skill].
 I've been using [a `ralph` skill][ralph-skill] for this.
 
 
+
+
+-------------------------------------------------------------
+
+
+
 ------------------------------------------------------------
 
 
@@ -167,6 +174,14 @@ I've been using [a `ralph` skill][ralph-skill] for this.
 * [ralphworkflow.com](https://ralphworkflow.com/)
 * [thedevlog.rebase.blog/links](https://thedevlog.rebase.blog/links/)
 * [nichoth/ralph][ralph]
+
+
+### Pages
+
+* [A love letter to Pi](./docs/pi.md)
+* [A spec is four documents in a trench coat](./docs/lifecycle.md)
+* [`redeye`](./docs/redeye.md)
+* [Chatto is Robots](./docs/chatto.md)
 
 
 ### Writing
@@ -210,3 +225,7 @@ I've been using [a `ralph` skill][ralph-skill] for this.
 [video-4]: https://youtu.be/4Nna09dG_c0?t=832
 [video-5]: https://youtu.be/4Nna09dG_c0?t=784
 [video-6]: https://youtu.be/4Nna09dG_c0?t=726
+
+
+
+
