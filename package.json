@@ -1,1 +1,11 @@
-{}
+{
+  "scripts": {
+    "toc": "markdown-toc --maxdepth 3 -i README.md"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "markdown-toc": "^1.2.0",
+    "version": "npm run toc && git add README.md",
+    "postversion": "git push --follow-tags"
+  }
+}
