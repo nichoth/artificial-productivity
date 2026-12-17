@@ -5,9 +5,13 @@
 <!-- toc -->
 
 - [you need a property catalog](#you-need-a-property-catalog)
+- [0. Prerequisites](#0-prerequisites)
   * [Install `research` skill](#install-research-skill)
   * [Install `hegel` skills](#install-hegel-skills)
-- [Bombadil](#bombadil)
+  * [Install `bombadil` skills](#install-bombadil-skills)
+- [1. Generate the catalog](#1-generate-the-catalog)
+- [2. Use the catalog](#2-use-the-catalog)
+  * [More](#more)
 
 <!-- tocstop -->
 
@@ -43,24 +47,40 @@ npx skills add antithesishq/antithesis-skills --skill antithesis-research
 npm i -D @hegeldev/hegel
 ```
 
-Hegel comes as Claude "plugins."
+Hegel comes with Claude "plugins."
 
 ```
 /plugin marketplace add hegeldev/hegel-skill
 /plugin install hegel-skill@hegeldev
 ```
 
-## Bombadil
+### Install `bombadil` skills
 
 ```sh
 npm i -D @antithesishq/bombadil
 npx skills add antithesishq/bombadil --skill '*'
 ```
 
-### 1. Generate the catalog
+## 1. Generate the catalog
 
-See [prompts/generate](./prompts/generate.md).
+See [prompts/generate](../prompts/generate.md).
 
-### 2. Use the catalog
+## 2. Use the catalog
+
+>
+> Alright, sweet. So now you've got a property catalogue.
+>
+
+See [prompts/verify.md](../prompts/verify.md).
+
+
+
+### More
+
+After implementing the fix for all tikcets created via the property tests,
+
+```
+/hegel-review
+```
 
 
