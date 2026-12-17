@@ -1,6 +1,8 @@
 {
   "scripts": {
-    "toc": "markdown-toc --maxdepth 3 -i README.md"
+    "toc:testing": "markdown-toc --maxdepth 3 -i docs/testing.md",
+    "toc:main": "markdown-toc --maxdepth 3 -i README.md",
+    "toc": "npm run toc:testing && npm run toc:main"
   },
   "dependencies": {},
   "devDependencies": {
