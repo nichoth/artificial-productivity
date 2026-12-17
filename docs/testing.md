@@ -82,5 +82,3 @@ After implementing the fix for all tikcets created via the property tests,
 ```
 /hegel-review
 ```
-
-

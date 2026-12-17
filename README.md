@@ -2,10 +2,9 @@
 
 How to use these things.
 
-Like most people, I have had success with splitting things into a
-**planning stage** followed by an **implementation stage**. The
-implementation phase can be kind of synchronous/interactive, or can be a
-fully auto Ralph loop.
+I have had success with splitting things into a **planning stage**
+followed by an **implementation stage**. The implementation phase can be kind
+of synchronous/interactive, or can be a fully auto Ralph loop.
 
 <details><summary><h2>Contents</h2></summary>
 
@@ -151,6 +150,18 @@ See [skills/prd][prd-skill].
 
 I've been using [a `ralph` skill][ralph-skill] for this.
 
+
+-----------------
+
+
+## Testing
+
+See [./docs/testing](./docs/testing.md).
+
+1. Install property testing skills
+2. generate properties
+3. test
+4. fix broken things
 
 
 ------------------------------------------------------------
