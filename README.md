@@ -153,11 +153,6 @@ I've been using [a `ralph` skill][ralph-skill] for this.
 
 
 
-
--------------------------------------------------------------
-
-
-
 ------------------------------------------------------------
 
 
@@ -182,6 +177,7 @@ I've been using [a `ralph` skill][ralph-skill] for this.
 * [A spec is four documents in a trench coat](./docs/lifecycle.md)
 * [`redeye`](./docs/redeye.md)
 * [Chatto is Robots](./docs/chatto.md)
+* [Testing](./docs/testing.md)
 
 
 ### Writing
