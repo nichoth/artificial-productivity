@@ -17,6 +17,7 @@ of synchronous/interactive, or can be a fully auto Ralph loop.
   * [Plan Mode](#plan-mode)
 - [The Ralph Loop](#the-ralph-loop)
   * [The Details](#the-details)
+- [Testing](#testing)
 - [See Also](#see-also)
   * [Pages](#pages)
   * [Writing](#writing)
