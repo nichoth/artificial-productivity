@@ -27,8 +27,7 @@ The scenario: you have just implemented a new product or feature via the
 > the folks at Antithesis have a skill pack you can use without the platform
 >
 
-The skill pack will walk through your codebase and generate a
-property catalogue.
+The skill pack will walk through your codebase and generate a property catalog.
 
 Once you have that property catalog, you can use it, in conjunction with the
 Bombadil and Hegel skill packs, to generate high value tests.
