@@ -101,8 +101,6 @@ Just type `/plan`. Instruct it to create a written list of tasks.
   src="image.png"
 />
 
----
-
 I highly recommend [this video][ralph-video-intro].
 
 The name *Ralph Wiggum Loop* made me think it was a joke or something, but
