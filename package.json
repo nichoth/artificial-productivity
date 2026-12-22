@@ -2,7 +2,7 @@
   "scripts": {
     "toc:testing": "markdown-toc --maxdepth 3 -i docs/testing.md",
     "toc:main": "markdown-toc --maxdepth 3 -i README.md",
-    "toc": "npm run toc:testing && npm run toc:main"
+    "toc": "for f in docs/prop-testing*.md; do markdown-toc --maxdepth 3 -i \"$f\"; done"
   },
   "dependencies": {},
   "devDependencies": {

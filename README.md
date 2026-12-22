@@ -188,8 +188,8 @@ See [./docs/testing](./docs/testing.md).
 * [A spec is four documents in a trench coat](./docs/lifecycle.md)
 * [`redeye`](./docs/redeye.md)
 * [Chatto is Robots](./docs/chatto.md)
-* [Prop Testing via Antithesis Skills (ghuntley.com)](./docs/prop-testing0.md)
-* [Prop Testing via `@hikikomorphism` skills](./docs/prop-testing1.md)
+* [Prop Testing via Antithesis Skills (ghuntley.com)](./docs/prop-testing_antithesis.md)
+* [Prop Testing via `@hikikomorphism` skills](./docs/prop-testing_malick.md)
 
 
 ### Writing
