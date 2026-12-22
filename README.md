@@ -141,7 +141,7 @@ See [this gist][gist] for a more realistic example of a loop, and also
 
 Have the agent interview you to determine the PRD document. I have a *skill*
 installed in my `~/.claude/skills` directory at path
-`~/.claude/skills/prd/SKILL.md`. That's how you install a skill. You just
+`~/.claude/skills/prd/SKILL.md`. That's how you install a skill, btw. You just
 paste some markdown to a specific location in your home directory.
 
 See [skills/prd][prd-skill].
