@@ -17,7 +17,6 @@ of synchronous/interactive, or can be a fully auto Ralph loop.
   * [Plan Mode](#plan-mode)
 - [The Ralph Loop](#the-ralph-loop)
   * [The Details](#the-details)
-- [Testing](#testing)
 - [See Also](#see-also)
   * [Pages](#pages)
   * [Writing](#writing)
@@ -151,27 +150,12 @@ See [skills/prd][prd-skill].
 I've been using [a `ralph` skill][ralph-skill] for this.
 
 
------------------
-
-
-## Testing
-
-See [./docs/testing](./docs/testing.md).
-
-1. Install property testing skills
-2. generate properties
-3. test
-4. fix broken things
-
-
 ------------------------------------------------------------
 
 
 ## See Also
 
 * [nearestnabors/ralph-wiggum-loop-starter][starter]
-* [Navigator's Guild](https://discord.gg/CsFQRPry), a Discord server
-* [ed3d.net](https://discord.gg/UfGPSQAye), Discord server
 * [Impeccable](https://impeccable.style/) -- Design fluency for AI
   harnesses (this is good)
 * [Ralph Audit Loop (OpenAI Codex)][codex-audit]

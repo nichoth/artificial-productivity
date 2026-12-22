@@ -16,7 +16,7 @@
 - **What "done" looks like** -- the contract.
 
 1. product requirements change frequently
-2. architecture stays in put for years
+2. architecture stays put for years
 3. implementation plan is done when the PR is merged
 
 > **Documentation should be layered by lifetime, not by topic**

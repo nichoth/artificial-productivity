@@ -1,4 +1,4 @@
-# `proptest-capaign` Skill Notes
+# `proptest-campaign` Skill Notes
 
 ## 1. Install Skills
 

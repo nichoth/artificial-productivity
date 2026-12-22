@@ -3,8 +3,8 @@
 The scenario: you have just implemented a new product or feature via the
 [`redeye`](./redeye.md) tool, and now you want to test it.
 
-These are notes on the workflow descirbed here:
-[huntley.com/agony](https://ghuntley.com/agony/).
+These are notes on the workflow described here:
+[ghuntley.com/agony](https://ghuntley.com/agony/).
 
 <details><summary><h2>Contents</h2></summary>
 
@@ -17,7 +17,6 @@ These are notes on the workflow descirbed here:
   * [Install `bombadil` skills and CLI](#install-bombadil-skills-and-cli)
 - [1. Generate the catalog](#1-generate-the-catalog)
   * [Properties](#properties)
-  * [`faults` files](#faults-files)
 - [2. Use the catalog](#2-use-the-catalog)
   * [Bombadil](#bombadil)
   * [Hegel](#hegel)
@@ -73,11 +72,12 @@ npx skills add antithesishq/bombadil --skill '*'
 
 ## 1. Generate the catalog
 
-See [prompts/generate](../prompts/generate.md).
+See [prompts/antithesis/0-prop-catalog](../prompts/antithesis/0-prop-catalog.md).
 
 This will create a property catalog in
 `antithesis/scratchbook/property-catalog.md`, and one file per property in
 `antithesis/scratchbook/properties/`.
+
 
 ### Properties
 
@@ -92,18 +92,6 @@ The **catalog** is an index, and includes priority and tier data.
 When something gets fixed, the property is marked answered. It is not deleted.
 
 
-### `faults` files
-
-A fault is a property that a Hegel test actually showed to be broken. 
-They go in `.scratch/faults/<issue>.md`. Each report includes the test that
-caught it, a command to reproduce it, the root cause, severity and a
-suggested fix. These files are temporary.
-
----
-
-One property produces zero or more fault files.
-
-
 ---
 
 ## 2. Use the catalog
@@ -112,7 +100,9 @@ One property produces zero or more fault files.
 > Alright, sweet. So now you've got a property catalogue.
 >
 
-See [prompts/verify.md](../prompts/verify.md).
+See [prompts/antithesis/1-prop-tests.md](../prompts/antithesis/1-prop-tests.md)
+to generate the tests from the property files.
+
 
 ### Bombadil
 
@@ -127,14 +117,14 @@ bombadil browser test <url> spec.ts
 Hegel tests run in your normal test runner, eg `tapzero`.
 
 Hegel prints a `.reproduceFailure("...")` line. It also saves failures in
-`.hegel/examples` locally,
+`.hegel/examples` locally.
 
 
 
 
 ## More
 
-After implementing the fix for all tikcets created via the property tests,
+After implementing the fix for all tickets created via the property tests,
 
 ```
 /hegel-review

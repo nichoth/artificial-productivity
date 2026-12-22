@@ -6,7 +6,7 @@ These are notes on the
 _[Hardening Codebases](https://recursion.wtf/posts/proptest-swarms/)_ and
 _[Maintainer Sympathy](https://recursion.wtf/posts/maintainer-sympathy/)_ are
 human facing overviews of the
-[proptest-capaign skill](https://github.com/inanna-malick/agent-skills/blob/main/skills/proptest-campaign/SKILL.md).
+[proptest-campaign skill](https://github.com/inanna-malick/agent-skills/blob/main/skills/proptest-campaign/SKILL.md).
 
 >
 > [!NOTE]

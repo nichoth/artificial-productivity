@@ -1,6 +1,6 @@
 # Prompts for Antithesis Skills
 
-**Do not** need the Antithesis platform. See
+**Do not need** the Antithesis platform. See
 [automatically verifying software via loops of agony](https://ghuntley.com/agony/).
 
 **Do need**

@@ -7,7 +7,7 @@ table. There are no limitations. Create property based tests in
 on the Antithesis platform.
 
 IMPORTANT: Do not implement fixes when you find the problems. Instead write
-them to a report as seperate markdown files in `.scratch/faults/<*.md>` so I can
+them to a report as separate markdown files in `.scratch/faults/<*.md>` so I can
 decide what to do next, and create an index page at `.scratch/faults/_index.md`
 with a summary of the findings.
 

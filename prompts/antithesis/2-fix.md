@@ -3,6 +3,7 @@ The tests already exist. Do not write new ones unless a fault has none.
 Do not run anything on the Antithesis platform.
 
 For each fault:
+
 1. REPRODUCE. Replay the recorded failure and watch it fail. If it doesn't
    reproduce, mark it `unreproduced` and move on. Do not guess at a fix.
 2. TRIAGE. Decide from evidence: bug in the code, or bug in the test?
@@ -17,4 +18,4 @@ For each fault:
 NEVER weaken, skip, or delete a property, narrow a generator, or add a
 tolerance or retry to make a test pass.
 
-When done, open a PR against `staging` summarizing what it introduces.
+When done, write a summary in local file `.scratch/faults/_status.md`.
