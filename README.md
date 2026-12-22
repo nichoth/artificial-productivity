@@ -200,6 +200,7 @@ See [./docs/testing](./docs/testing.md).
 * [repomirror/repomirror.md][repomirror]
 * [github.com/nichoth/ralph][ralph] -- an expanded form of this document
 * [github.com/snarktank/ralph][snarktank]
+* [automatically verifying software via loops of agony](https://ghuntley.com/agony/)
 
 
 ### Video
@@ -211,6 +212,7 @@ See [./docs/testing](./docs/testing.md).
 * ["How do you build specs? It's really simple"][video-4]
 * ["This is now my pin"][video-5]
 * ["Show you how you create specs"][video-6]
+* [We won, what now? | Will Wilson](https://youtu.be/9O6T-iyC4yA)
 
 [speckit-blog]: https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/
 [ed3d-command]: https://github.com/ed3dai/ed3d-plugins/blob/main/plugins/ed3d-plan-and-execute/README.md
@@ -233,7 +235,3 @@ See [./docs/testing](./docs/testing.md).
 [video-4]: https://youtu.be/4Nna09dG_c0?t=832
 [video-5]: https://youtu.be/4Nna09dG_c0?t=784
 [video-6]: https://youtu.be/4Nna09dG_c0?t=726
-
-
-
-
