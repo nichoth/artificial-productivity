@@ -98,7 +98,8 @@ Just type `/plan`. Instruct it to create a written list of tasks.
 <img
   width="300"
   alt="image"
-  src="https://gist.github.com/user-attachments/assets/2c796c59-598a-467d-9727-82bc4a83b63b" />
+  src="image.png"
+/>
 
 ---
 
@@ -189,7 +190,8 @@ See [./docs/testing](./docs/testing.md).
 * [A spec is four documents in a trench coat](./docs/lifecycle.md)
 * [`redeye`](./docs/redeye.md)
 * [Chatto is Robots](./docs/chatto.md)
-* [Testing](./docs/testing.md)
+* [Prop Testing via Antithesis Skills (ghuntley.com)](./docs/prop-testing0.md)
+* [Prop Testing via `@hikikomorphism` skills](./docs/prop-testing1.md)
 
 
 ### Writing
